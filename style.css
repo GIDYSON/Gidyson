@@ -1,0 +1,30 @@
+body{background-color: black;
+    color:white;
+    font-family: Arial}
+    h1{color: red;}
+    h2{color: red;}
+nav{background-color: red;
+   padding: 15px;}
+nav a{color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;}
+    #predictions {
+    margin-top: 30px;
+}
+
+.prediction {
+    background: #252525;
+    border-left: 4px solid orange;
+    padding: 12px;
+    margin: 12px 0;
+    border-radius: 8px;
+}
+
+.prediction h3 {
+    color: orange;
+}
+
+.prediction p {
+    color: white;
+}
